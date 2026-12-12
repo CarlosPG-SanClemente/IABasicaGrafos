@@ -68,25 +68,30 @@ public class TanksWaypointsFollow : MonoBehaviour {
 
     // Ir ao helicóptero (waypoint 0)
     public void GotoHeli() {
-        graph.AStar(currentNode, waypoints[0]);
+        graph.AStar(currentNode, waypoints[1]);
         currentWP = 0;
     }
 
     // Ir ás ruínas (waypoint 7)
     public void GotoRuin() {
-        graph.AStar(currentNode, waypoints[7]);
+        graph.AStar(currentNode, waypoints[3]);
         currentWP = 0;
     }
 
     // Ir á rocha (waypoint 1)
     public void GotoRock() {
-        graph.AStar(currentNode, waypoints[1]);
+        graph.AStar(currentNode, waypoints[4]);
         currentWP = 0;
     }
 
     // Ir á fábrica (waypoint 4)
     public void GotoFactory() {
-        graph.AStar(currentNode, waypoints[4]);
+        graph.AStar(currentNode, waypoints[2]);
+        currentWP = 0;
+    }
+
+    public void GotoNuke() {
+        graph.AStar(currentNode, waypoints[0]);
         currentWP = 0;
     }
 
